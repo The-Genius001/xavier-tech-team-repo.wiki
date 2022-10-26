@@ -1,0 +1,1 @@
+The sound system is easy to lern, but hard to master. To start, you have amps and controllers in the back left of the stage, these can be turned on by the switch in the floor of the booth, and the switch on the wall by the amp rack. Once they are turned on, make sure that every unit is light up and green. If any unit apears to not be working, tell Mr Lincemyer, or Mr Vanuland
