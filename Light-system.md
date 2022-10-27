@@ -19,3 +19,5 @@ For other setups, like a preformace use page one. On defalt it starts on page 1,
 
 ## list of light channels (WIP)
 
+## Floor lights
+The floor lights can be turned on and off by the circut bracker by the amp rack(left side of the stage in the middle of the left wall). Find the brakers labeled floor lights and flip them to the colsed position. Now the lights should be on. To turn them off more the breakers to the closed position.
