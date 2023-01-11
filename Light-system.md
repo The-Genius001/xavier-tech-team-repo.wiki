@@ -14,10 +14,7 @@ For mass, we use the sliders on the top right of the controller. The mass lights
 * Turn on the altar lights
 * after the petations are said and the people saying the petitions have left the ambo, turn of the ambo light so that the focus is on the altar.
 
-## other
-For other setups, like a preformace use page one. On defalt it starts on page 1, but if you are on page 2 you can reach page one by pressing PAGE -> 2 -> PAGE. Now the top right sliders are binded to the top label. 
 
-## list of light channels (WIP)
 
 ## Floor lights
-The floor lights can be turned on and off by the circut bracker by the amp rack(left side of the stage in the middle of the left wall). Find the brakers labeled floor lights and flip them to the colsed position. Now the lights should be on. To turn them off more the breakers to the closed position.
+The floor lights can be turned on and off by the circut bracker by the amp rack(left side of the stage in the middle of the left wall). Find the brakers labeled floor lights and flip them to the colsed position. Now the lights should be on. To turn them off more the breakers to the closed position.(breakers 9 and 11)
