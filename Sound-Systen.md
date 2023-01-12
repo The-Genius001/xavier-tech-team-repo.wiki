@@ -24,5 +24,8 @@ To controll the volume of a channel to the main speakers, you can use the fadder
 ## gain
 Gain is not the same as volume. Volume is how much sound come out of the speakers, while gain can determins the quality and amount of the infromation(sound) you are feeding the amps(amps make sound loud). Gain can increse or decrease quality or amound of infromation(sound). If the gain is too low, it can make the information(sound) full of noise("grainy" sound or crakling sound). If the gain is set to high, the system may go into a feedback loop, or the information(sound) may be distorded oor cliped.
 
+## AUX outputs
+AUX outputs are outputs simular to the main output that can be controlled by dials on the sound board.
+
 ### Other pages
 see this page for the mics :[Mics](https://github.com/The-Genius001/xavier-tech-team-repo/wiki/Mics)
