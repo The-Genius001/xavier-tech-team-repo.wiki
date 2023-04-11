@@ -1,20 +1,23 @@
-The light system is controlled either by the light switches by the doors, or the light control panel in the booth. Only one can be used at a time. You can have both on, but the lights will be controlled with the light switch and not the control panel. On the back of the control panel is a black switch. This is the power switch. The monitor by the pannel may also need to be turned on and off by pressing its power button. 
+The light system is controlled either by the light switches by the doors, or QLC+ on the computer . Only one can be used at a time. You can have both on, but the lights will be controlled with the light switch and not QLC+. 
 
 ## controlling channels
-To control an indivudal light channel, select it by pressing the number on the number pad. Then use the wheel on the left to controll the light(up is brighted and down is duller). 
+Use simple desk for things that require few channels and are not complicated setups. To use simple desk, go to the tab on the bottom of QLC+ labeled simple desk. You can control individual channels using the faders. To release a channel, press the X button on the bottom of the fader, this gives other parts of QLC+ control of that channel. You can release all channels by pressing the X in the top right corner. When a channel is highlighted in red it is controlled by simple desk and cannot be overridden by anything on the computer. Simple desk will also display values if another part has control, but it will not be highlighted in red.
 
-***
+## advanced control.
+If you are trying to do a extremely complex light show, use the show tab. This allows you to keyframe the light channels outputs on a graph that moves at a specific tic rate. It is basically the same as animating things in blender or unreal engine. (Speaking of unreal engine, it does have DMX support if someone wanted to use it.)
 
-For mass, we use the sliders on the top right of the controller. The mass lights are labeld on the bottom of the sliders. To use the mass light setup on the sliders, press PAGE, 2 on the # pad, and then PAGE again. Now you are on page two of the sliders and can now use the mass lighting setup instead of the defult setup. 
+For something less complex, use virtual console and scenes. These allow you to use predefined scenes as functions that can be activated by inputs, like a button on screen, but also with midi controls, if you felt you needed something like that. (it also works with OSC, which sound to light uses.) You can create a scene manually in the functions tab, or dump values from simple desk into a scene by pressing the dump button in the top left of simple desk.
+
+
 
 ## Mass setup
-* turn on the celing lights
+* turn on the celling lights
 * turn on the wall lights
-* Turn on the ambo lights
+* Turn on the ambo lights when someone steps up and keep it on for the rest of mass until the petitions are said and people have steped down from the altar.
 * Turn on the altar lights
-* after the petations are said and the people saying the petitions have left the ambo, turn of the ambo light so that the focus is on the altar.
+
 
 
 
 ## Floor lights
-The floor lights can be turned on and off by the circut bracker by the amp rack(left side of the stage in the middle of the left wall). Find the brakers labeled floor lights and flip them to the colsed position. Now the lights should be on. To turn them off more the breakers to the closed position.(breakers 9 and 11)
+The floor lights can be turned on and off by the circuit beaker by the amp rack(left side of the stage in the middle of the left wall). Find the brakers labeled floor lights and flip them to the closed position. Now the lights should be on. To turn them off more the breakers to the closed position.(breakers 9 and 11)
